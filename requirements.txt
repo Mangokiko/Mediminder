@@ -1,0 +1,52 @@
+# MediMinder — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Google ADK — Agent framework
+google-adk>=0.1.0
+
+# Google Generative AI — Gemini API
+google-generativeai>=0.8.0
+
+# MCP Protocol SDK
+mcp>=1.0.0
+
+# Database — Encrypted SQLite
+# Note: sqlcipher3 requires SQLCipher binary. See README for install instructions.
+sqlcipher3-binary>=0.5.0  # Pre-built wheels (Windows/macOS/Linux)
+# Fallback if sqlcipher3-binary fails: use pysqlcipher3
+
+# HTTP client for NIH APIs
+httpx>=0.27.0
+aiohttp>=3.9.0
+
+# PDF generation
+reportlab>=4.2.0
+Pillow>=10.0.0  # For images in PDF
+
+# Notification (cross-platform)
+plyer>=2.1.0   # Windows/macOS/Linux notifications
+
+# Data validation and models
+pydantic>=2.7.0
+
+# Scheduling (for reminder agent)
+apscheduler>=3.10.0
+
+# Security / Cryptography
+cryptography>=42.0.0  # AES-256, PBKDF2
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Utilities
+python-dateutil>=2.9.0
+pytz>=2024.1
+
+# Testing
+pytest>=8.2.0
+pytest-asyncio>=0.23.0
+pytest-mock>=3.14.0
+
+# Development
+black>=24.0.0
+ruff>=0.4.0
